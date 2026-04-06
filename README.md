@@ -168,21 +168,6 @@ https://github.com/user-attachments/assets/2ebbe5da-b47a-4d1f-bde4-8d56de882de1
 
 ---
 
-## 🌐 Deployment (Bonus)
-
-You can deploy this project using platforms like Render for free hosting.
-
----
-
-## 📌 Future Improvements
-
-* Add database integration
-* Support more chatbot responses
-* Integrate with real WhatsApp API
-* Add NLP for smarter replies
-
----
-
 ## Made with 💕 Bhavith
 
 ---
