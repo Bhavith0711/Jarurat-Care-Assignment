@@ -149,6 +149,7 @@ POST http://localhost:8080/webhook
 
 * API request in Postman
 <img width="1225" height="681" alt="image" src="https://github.com/user-attachments/assets/56ab1461-5c83-4fbf-955d-235b7b7ba677" />
+<img width="1199" height="693" alt="image" src="https://github.com/user-attachments/assets/ae2c58a6-f024-465e-baa2-3b9c80603aa6" />
 
 * API response
 * Console logs
